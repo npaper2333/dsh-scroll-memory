@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conversation scroll memory",
+    "description": "Remembers each conversation's last reading position locally and restores it after switching sessions or reloading the page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

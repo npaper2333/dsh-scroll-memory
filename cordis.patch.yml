@@ -1,0 +1,3 @@
+- insert:
+    - id: scroll-memory
+      name: '@local/dsh-scroll-memory'
